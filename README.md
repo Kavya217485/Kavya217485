@@ -54,3 +54,7 @@ I enjoy experimenting with AI tools, learning new technologies, and turning idea
 ## 🔥 GitHub Contribution Streak
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Kavya217485&theme=tokyonight&hide_border=true)
+
+## 📈 Contribution Activity
+
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Kavya217485&theme=tokyo-night&hide_border=true)
