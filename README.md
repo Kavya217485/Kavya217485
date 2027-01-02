@@ -47,3 +47,6 @@ I enjoy experimenting with AI tools, learning new technologies, and turning idea
 - **LinkedIn:** https://www.linkedin.com/in/kavya-mukhija-6333763a6/
 - **GitHub:** https://github.com/Kavya217485
 - **Email:** mukhijakavya81@gmail.com
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kavya217485&show_icons=true&theme=tokyonight&hide_border=true)
