@@ -50,3 +50,7 @@ I enjoy experimenting with AI tools, learning new technologies, and turning idea
 ## 📊 GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kavya217485&show_icons=true&theme=tokyonight&hide_border=true)
+
+## 🔥 GitHub Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Kavya217485&theme=tokyonight&hide_border=true)
